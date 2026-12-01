@@ -1,0 +1,99 @@
+﻿scenario,mode,order,released,destination,deadline,requested_at,granted_at,picked_up_at,delivered_at,state,on_time,version,holder,last_authorized,reason
+control,baseline,O1,0,J,32,4,14,19,29,DELIVERED,1,2,C1,R1,
+control,baseline,O2,0,D,17,4,4,9,14,DELIVERED,1,2,C2,R2,
+control,baseline,O3,0,B,13,4,9,11,14,DELIVERED,0,2,C3,R3,
+control,baseline,O4,0,D,24,4,11,14,19,DELIVERED,1,2,C4,R4,
+control,baseline,O5,2,J,28,6,19,21,31,DELIVERED,0,2,C5,R5,
+control,baseline,O6,3,B,24,7,21,25,28,DELIVERED,0,2,C6,R6,
+control,baseline,O7,6,D,34,10,25,28,33,DELIVERED,1,2,C7,R7,
+control,protected,O1,0,J,32,4,14,19,29,DELIVERED,1,2,C1,R1,
+control,protected,O2,0,D,17,4,4,9,14,DELIVERED,1,2,C2,R2,
+control,protected,O3,0,B,13,4,9,11,14,DELIVERED,0,2,C3,R3,
+control,protected,O4,0,D,24,4,11,14,19,DELIVERED,1,2,C4,R4,
+control,protected,O5,2,J,28,6,19,21,31,DELIVERED,0,2,C5,R5,
+control,protected,O6,3,B,24,7,21,25,28,DELIVERED,0,2,C6,R6,
+control,protected,O7,6,D,34,10,25,28,33,DELIVERED,1,2,C7,R7,
+courier-out,baseline,O1,0,J,32,4,,,,RECOVERY,0,1,K1,,ячейка осталась занята
+courier-out,baseline,O2,0,D,17,4,4,,,RECOVERY,0,2,H,R2,резервный курьер не прибыл
+courier-out,baseline,O3,0,B,13,4,,,,RECOVERY,0,1,K3,,ячейка осталась занята
+courier-out,baseline,O4,0,D,24,4,,,,RECOVERY,0,1,K4,,ячейка осталась занята
+courier-out,baseline,O5,2,J,28,6,,,,RECOVERY,0,1,K5,,ячейка осталась занята
+courier-out,baseline,O6,3,B,24,7,,,,RECOVERY,0,1,K6,,ячейка осталась занята
+courier-out,baseline,O7,6,D,34,10,,,,RECOVERY,0,1,K7,,ячейка осталась занята
+courier-out,protected,O1,0,J,32,4,13,18,28,DELIVERED,1,2,C1,R1,
+courier-out,protected,O2,0,D,17,4,4,11,16,DELIVERED,1,3,C2,S2,
+courier-out,protected,O3,0,B,13,4,11,13,16,DELIVERED,0,2,C3,R3,
+courier-out,protected,O4,0,D,24,4,18,21,26,DELIVERED,0,2,C4,R4,
+courier-out,protected,O5,2,J,28,6,21,23,33,DELIVERED,0,2,C5,R5,
+courier-out,protected,O6,3,B,24,7,23,27,30,DELIVERED,0,2,C6,R6,
+courier-out,protected,O7,6,D,34,10,27,30,35,DELIVERED,0,2,C7,R7,
+hub-out,baseline,O1,0,J,32,4,,,,RECOVERY,0,1,K1,,приём не возобновлён
+hub-out,baseline,O2,0,D,17,4,,,,RECOVERY,0,1,K2,,приём не возобновлён
+hub-out,baseline,O3,0,B,13,4,,,,RECOVERY,0,1,K3,,приём не возобновлён
+hub-out,baseline,O4,0,D,24,4,,,,RECOVERY,0,1,K4,,приём не возобновлён
+hub-out,baseline,O5,2,J,28,6,,,,RECOVERY,0,1,K5,,приём не возобновлён
+hub-out,baseline,O6,3,B,24,7,,,,RECOVERY,0,1,K6,,приём не возобновлён
+hub-out,baseline,O7,6,D,34,10,,,,RECOVERY,0,1,K7,,приём не возобновлён
+hub-out,protected,O1,0,J,32,4,16,21,31,DELIVERED,1,2,C1,R1,
+hub-out,protected,O2,0,D,17,4,11,16,21,DELIVERED,0,2,C2,R2,
+hub-out,protected,O3,0,B,13,4,21,23,26,DELIVERED,0,2,C3,R3,
+hub-out,protected,O4,0,D,24,4,23,26,31,DELIVERED,0,2,C4,R4,
+hub-out,protected,O5,2,J,28,6,26,28,38,DELIVERED,0,2,C5,R5,
+hub-out,protected,O6,3,B,24,7,28,32,35,DELIVERED,0,2,C6,R6,
+hub-out,protected,O7,6,D,34,10,32,35,40,DELIVERED,0,2,C7,R7,
+road-closed,baseline,O1,0,J,32,4,14,19,29,DELIVERED,1,2,C1,R1,
+road-closed,baseline,O2,0,D,17,4,4,9,,RECOVERY,0,2,R2,R2,запланированный участок закрыт
+road-closed,baseline,O3,0,B,13,4,9,11,14,DELIVERED,0,2,C3,R3,
+road-closed,baseline,O4,0,D,24,4,11,14,,RECOVERY,0,2,R4,R4,запланированный участок закрыт
+road-closed,baseline,O5,2,J,28,6,19,21,31,DELIVERED,0,2,C5,R5,
+road-closed,baseline,O6,3,B,24,7,21,25,28,DELIVERED,0,2,C6,R6,
+road-closed,baseline,O7,6,D,34,10,25,28,,RECOVERY,0,2,R7,R7,запланированный участок закрыт
+road-closed,protected,O1,0,J,32,4,14,19,29,DELIVERED,1,2,C1,R1,
+road-closed,protected,O2,0,D,17,4,4,9,25,DELIVERED,0,2,C2,R2,
+road-closed,protected,O3,0,B,13,4,9,11,14,DELIVERED,0,2,C3,R3,
+road-closed,protected,O4,0,D,24,4,11,14,30,DELIVERED,0,2,C4,R4,
+road-closed,protected,O5,2,J,28,6,19,21,31,DELIVERED,0,2,C5,R5,
+road-closed,protected,O6,3,B,24,7,21,25,28,DELIVERED,0,2,C6,R6,
+road-closed,protected,O7,6,D,34,10,25,28,44,DELIVERED,0,2,C7,R7,
+isolation,baseline,O1,0,J,32,4,14,19,29,DELIVERED,1,2,C1,R1,
+isolation,baseline,O2,0,D,17,4,4,9,,RECOVERY,0,2,R2,R2,запланированный участок закрыт
+isolation,baseline,O3,0,B,13,4,9,11,14,DELIVERED,0,2,C3,R3,
+isolation,baseline,O4,0,D,24,4,11,14,,RECOVERY,0,2,R4,R4,запланированный участок закрыт
+isolation,baseline,O5,2,J,28,6,19,21,31,DELIVERED,0,2,C5,R5,
+isolation,baseline,O6,3,B,24,7,21,25,28,DELIVERED,0,2,C6,R6,
+isolation,baseline,O7,6,D,34,10,25,28,33,DELIVERED,1,2,C7,R7,
+isolation,protected,O1,0,J,32,4,14,19,29,DELIVERED,1,2,C1,R1,
+isolation,protected,O2,0,D,17,4,4,9,22,DELIVERED,0,2,C2,R2,
+isolation,protected,O3,0,B,13,4,9,11,14,DELIVERED,0,2,C3,R3,
+isolation,protected,O4,0,D,24,4,11,14,22,DELIVERED,1,2,C4,R4,
+isolation,protected,O5,2,J,28,6,19,21,31,DELIVERED,0,2,C5,R5,
+isolation,protected,O6,3,B,24,7,21,25,28,DELIVERED,0,2,C6,R6,
+isolation,protected,O7,6,D,34,10,25,28,33,DELIVERED,1,2,C7,R7,
+combined,baseline,O1,0,J,32,4,,,,RECOVERY,0,1,K1,,ячейка осталась занята
+combined,baseline,O2,0,D,17,4,4,,,RECOVERY,0,2,H,R2,выдача не возобновлена
+combined,baseline,O3,0,B,13,4,,,,RECOVERY,0,1,K3,,ячейка осталась занята
+combined,baseline,O4,0,D,24,4,,,,RECOVERY,0,1,K4,,ячейка осталась занята
+combined,baseline,O5,2,J,28,6,,,,RECOVERY,0,1,K5,,ячейка осталась занята
+combined,baseline,O6,3,B,24,7,,,,RECOVERY,0,1,K6,,ячейка осталась занята
+combined,baseline,O7,6,D,34,10,,,,RECOVERY,0,1,K7,,ячейка осталась занята
+combined,protected,O1,0,J,32,4,14,19,29,DELIVERED,1,2,C1,R1,
+combined,protected,O2,0,D,17,4,4,14,30,DELIVERED,0,3,C2,S2,
+combined,protected,O3,0,B,13,4,19,21,24,DELIVERED,0,2,C3,R3,
+combined,protected,O4,0,D,24,4,21,24,40,DELIVERED,0,2,C4,R4,
+combined,protected,O5,2,J,28,6,24,26,36,DELIVERED,0,2,C5,R5,
+combined,protected,O6,3,B,24,7,26,30,33,DELIVERED,0,2,C6,R6,
+combined,protected,O7,6,D,34,10,30,33,49,DELIVERED,0,2,C7,R7,
+no-spare,baseline,O1,0,J,32,4,,,,RECOVERY,0,1,K1,,ячейка осталась занята
+no-spare,baseline,O2,0,D,17,4,4,,,RECOVERY,0,2,H,R2,резервный курьер не прибыл
+no-spare,baseline,O3,0,B,13,4,,,,RECOVERY,0,1,K3,,ячейка осталась занята
+no-spare,baseline,O4,0,D,24,4,,,,RECOVERY,0,1,K4,,ячейка осталась занята
+no-spare,baseline,O5,2,J,28,6,,,,RECOVERY,0,1,K5,,ячейка осталась занята
+no-spare,baseline,O6,3,B,24,7,,,,RECOVERY,0,1,K6,,ячейка осталась занята
+no-spare,baseline,O7,6,D,34,10,,,,RECOVERY,0,1,K7,,ячейка осталась занята
+no-spare,protected,O1,0,J,32,4,,,,RECOVERY,0,1,K1,,ячейка осталась занята
+no-spare,protected,O2,0,D,17,4,4,,,RECOVERY,0,2,H,R2,доступного заменяющего курьера нет
+no-spare,protected,O3,0,B,13,4,,,,RECOVERY,0,1,K3,,ячейка осталась занята
+no-spare,protected,O4,0,D,24,4,,,,RECOVERY,0,1,K4,,ячейка осталась занята
+no-spare,protected,O5,2,J,28,6,,,,RECOVERY,0,1,K5,,ячейка осталась занята
+no-spare,protected,O6,3,B,24,7,,,,RECOVERY,0,1,K6,,ячейка осталась занята
+no-spare,protected,O7,6,D,34,10,,,,RECOVERY,0,1,K7,,ячейка осталась занята
